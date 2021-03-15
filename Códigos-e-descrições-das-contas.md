@@ -299,44 +299,89 @@ dfp|6.03.07|Aplicações financeiras vinculadas
 dfp|6.03.08|Aplicações Financeiras
 dfp|6.03.08|Aplicações financeiras
 dfp|6.03.08|Aplicações financeiras vinculadas a financiamentos (caixa restrito)
-itr|1.01.02|Aplicações Financeiras
-itr|1.01.02.01|Aplicações Financeiras Avaliadas a Valor Justo através do Resultado
-itr|1.01.02.02|Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes
-itr|1.01.02.03|Aplicações Financeiras Avaliadas ao Custo Amortizado
-itr|1.02.01.01|Aplicações Financeiras Avaliadas a Valor Justo através do Resultado
-itr|1.02.01.02|Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes
-itr|1.02.01.03|Aplicações Financeiras Avaliadas ao Custo Amortizado
 itr|1.01.01.02|Aplicações Financeiras
 itr|1.01.01.02|Aplicações Financeiras com Liquidez Imediata
+itr|1.01.01.02|Aplicações Financeiras de Liquidez Imediata
+itr|1.01.01.02|Aplicações financeiras
+itr|1.01.01.02|Aplicações financeiras de liquidez imediata
+itr|1.01.01.03|Aplicações Financeiras
+itr|1.01.01.03|Aplicações financeiras de liquidez imediata
+itr|1.01.02.01.03|Aplicações Financeiras
+itr|1.01.02.01.03|Aplicações Financeiras Avaliadas a Valor Justo
+itr|1.01.02.01.03|Aplicações Financeiras Avaliadas a Valor Justo através do Resultado
+itr|1.01.02.01.03|Aplicações Financeiras Avaliadas a Valor Justo através do resultado
+itr|1.01.02.01.03|Aplicações Financeiras Avaliadas a Valor Justo através do resultado - Ações Usiminas
+itr|1.01.02.01.03|Aplicações Financeiras Avaliadas a Valor Justo através doResultado
+itr|1.01.02.01.03|Aplicações Financeiras Avaliadas ao Custo Amortizado
+itr|1.01.02.01.03|Aplicações Financeiras Vinculadas
+itr|1.01.02.01.03|Aplicações Financeiras no Mercado Aberto e Recursos Vinculados
+itr|1.01.02.01.03|Aplicações financeiras
+itr|1.01.02.01.03|Aplicações financeiras vinculadas
 itr|1.01.02.01.04|Aplicações Financeiras
 itr|1.01.02.01.05|Aplicações Financeiras - conta reserva
-itr|1.02.01.02.02|Aplicações financeiras vinculadas
-itr|1.01.02.01.03|Aplicações Financeiras
-itr|1.02.01.10.04|Aplicações financeiras vinculadas
-itr|1.01.02.01.03|Aplicações Financeiras Avaliadas a Valor Justo através do Resultado
-itr|1.01.02.01.03|Aplicações financeiras vinculadas
-itr|1.02.01.10.05|Aplicações Financeiras
-itr|1.01.02.01.03|Aplicações Financeiras Avaliadas a Valor Justo através doResultado
-itr|1.01.01.02|Aplicações financeiras
-itr|1.01.01.03|Aplicações Financeiras
-itr|1.01.02.01.03|Aplicações Financeiras Vinculadas
-itr|1.02.01.10.06|Aplicações Financeiras
-itr|1.01.01.02|Aplicações financeiras de liquidez imediata
-itr|1.01.01.03|Aplicações financeiras de liquidez imediata
-itr|1.02.01.03.01|Aplicações Financeiras
-itr|1.01.02.01.03|Aplicações financeiras
-itr|1.01.08.03.01|Aplicações Financeiras - conta reserva
-itr|1.02.01.10.04|Aplicações financeiras - conta reserva
+itr|1.01.02.01|Aplicações Financeiras Avaliadas a Valor Justo através do Resultado
+itr|1.01.02.02|Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes
 itr|1.01.02.03.01|Aplicações Financeiras Resgatáveis acima de 90 dias
-itr|1.01.08.03.03|Aplicações financeiras vinculadas
-itr|1.02.01.10.05|Aplicações financeiras vinculadas
 itr|1.01.02.03.01|Aplicações financeiras
-itr|1.01.02.01.03|Aplicações Financeiras no Mercado Aberto e Recursos Vinculados
-itr|1.01.02.01.03|Aplicações Financeiras Avaliadas a Valor Justo através do resultado - Ações Usiminas
-itr|1.01.02.01.03|Aplicações Financeiras Avaliadas a Valor Justo através do resultado
-itr|1.01.01.02|Aplicações Financeiras de Liquidez Imediata
-itr|1.01.03.02.04|Aplicações financeiras
-itr|1.01.02.01.03|Aplicações Financeiras Avaliadas a Valor Justo
-itr|1.01.02.01.03|Aplicações Financeiras Avaliadas ao Custo Amortizado
 itr|1.01.02.03.02|Aplicações Financeiras
-
+itr|1.01.02.03|Aplicações Financeiras Avaliadas ao Custo Amortizado
+itr|1.01.02|Aplicações Financeiras
+itr|1.01.03.02.04|Aplicações financeiras
+itr|1.01.08.03.01|Aplicações Financeiras - conta reserva
+itr|1.01.08.03.03|Aplicações financeiras vinculadas
+itr|1.02.01.01|Aplicações Financeiras Avaliadas a Valor Justo através do Resultado
+itr|1.02.01.02.02|Aplicações financeiras vinculadas
+itr|1.02.01.02|Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes
+itr|1.02.01.03.01|Aplicações Financeiras
+itr|1.02.01.03|Aplicações Financeiras Avaliadas ao Custo Amortizado
+itr|1.02.01.10.04|Aplicações financeiras - conta reserva
+itr|1.02.01.10.04|Aplicações financeiras vinculadas
+itr|1.02.01.10.05|Aplicações Financeiras
+itr|1.02.01.10.05|Aplicações financeiras vinculadas
+itr|1.02.01.10.06|Aplicações Financeiras
+itr|6.01.02.01|Aplicações Financeiras Avaliadas a Valor Justo através do Resultado
+itr|6.01.02.01|Aplicações financeiras
+itr|6.01.02.02|Aplicações financeiras
+itr|6.01.02.04|Aplicações financeiras
+itr|6.01.02.07|Aplicações Financeiras
+itr|6.01.02.07|Aplicações financeiras de títulos para negociação
+itr|6.01.02.14|Aplicações financeiras
+itr|6.01.03.03|Aplicações Financeiras de Curto Prazo
+itr|6.01.03.03|Aplicações financeiras de curto prazo
+itr|6.01.03.05|Aplicações financeiras
+itr|6.01.10|Aplicações financeiras
+itr|6.02.01|Aplicações Financeiras
+itr|6.02.01|Aplicações Financeiras Líquidas de Resgastes
+itr|6.02.01|Aplicações Financeiras líquidas de resgate
+itr|6.02.01|Aplicações Financeiras, Líquidas
+itr|6.02.01|Aplicações financeiras
+itr|6.02.01|Aplicações financeiras circulantes
+itr|6.02.01|Aplicações financeiras, liquidas de resgates
+itr|6.02.02|Aplicações Financeiras
+itr|6.02.02|Aplicações financeiras
+itr|6.02.02|Aplicações financeiras e recursos  vinculados
+itr|6.02.03|Aplicações Financeiras
+itr|6.02.03|Aplicações Financeiras Vinculadas
+itr|6.02.03|Aplicações financeiras
+itr|6.02.03|Aplicações financeiras - Títulos mantidos para negociação
+itr|6.02.03|Aplicações financeiras - conta reserva
+itr|6.02.04|Aplicações Financeiras
+itr|6.02.04|Aplicações financeiras
+itr|6.02.05|Aplicações Financeiras
+itr|6.02.05|Aplicações financeiras
+itr|6.02.05|Aplicações financeiras vinculadas
+itr|6.02.05|Aplicações financeiras vinculadas, líquida
+itr|6.02.06|Aplicações Financeiras
+itr|6.02.06|Aplicações financeiras
+itr|6.02.06|Aplicações financeiras vinculadas
+itr|6.02.07|Aplicações financeiras
+itr|6.02.08|Aplicações Financeiras Mantidas para Negociação
+itr|6.02.08|Aplicações financeiras liquidas
+itr|6.02.09|Aplicações financeiras e títulos e valores mobiliários, líquidos
+itr|6.02.09|Aplicações financeiras mantidas até o vencimento
+itr|6.02.11|Aplicações Financeiras
+itr|6.02.11|Aplicações Financeiras Avaliadas ao Custo Amortizado
+itr|6.02.11|Aplicações Financeiras Avaliadas ao Valor Justo
+itr|6.02.16|Aplicações financeiras
+itr|6.03.02|Aplicações financeiras
+itr|6.03.04|Aplicações Financeiras
