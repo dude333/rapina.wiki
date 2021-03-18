@@ -11,81 +11,23 @@ TABELA|CD_CONTA|DS_CONTA
 dfp|1.01|Caixa e Equivalentes de Caixa
 dfp|1.01.01|Caixa e Equivalentes de Caixa
 dfp|1.01.01.01|Caixa e Equivalentes de Caixa
-dfp|1.01.01.01|Caixa e Equivalentes de Caixa - Disponíveis
-dfp|1.01.01.01|Caixa e Equivalentes de caixa e aplicações financeiras
 dfp|1.01.01.01|Caixa e equivalentes de caixa
+dfp|1.01.01.01|Caixa e Equivalentes de Caixa - Disponíveis
+dfp|1.01.01.01|Caixa e equivalente de caixa
+dfp|1.01.01.01|Caixa e Equivalentes de caixa e aplicações financeiras
+dfp|1.01.01.01|Caixa e Equivalente de Caixa
 dfp|1.01.01.02|Caixa e equivalentes de caixa
-dfp|6.01.02.03|Caixa e equivalentes de caixa - Investimento mantido para venda
-dfp|6.01.02.07|Caixa e equivalentes de caixa - Investimento mantido para venda
-dfp|6.01.02.11|Caixa e equivalentes de caixa de operações descontinuadas
-dfp|6.02.02|Caixa e Equivalentes de Caixa de Empresas Incorporadas
-dfp|6.02.02|Caixa e equivalentes de caixa - Tegma Logística integrada S.A.
-dfp|6.02.02|Caixa e equivalentes de caixa de controlada adquirida
-dfp|6.02.02|Caixa e equivalentes de caixa por incorporação
-dfp|6.02.03|Caixa e Equivalentes de Caixa - Aquisição Extrafarma
-dfp|6.02.03|Caixa e equivalentes de caixa de controladas adquiridas
-dfp|6.02.03|Caixa e equivalentes de caixa de controladas adquiridas (vendidas)
-dfp|6.02.04|Caixa e Equivalentes de caixa das empresas adquiridas, liquido das contas garantidas
-dfp|6.02.04|Caixa e equivalentes de caixa de ativos mantidos para venda, apresentados em linha separada nas DF's
-dfp|6.02.04|Caixa e equivalentes de caixa incorporado
-dfp|6.02.05|Caixa e Equivalentes de Caixa por Aquisição de Sociedade
-dfp|6.02.05|Caixa e Equivalentes de Caixa por Consolidação de Sociedades
-dfp|6.02.05|Caixa e equivalentes de caixa ativos mantidos para venda, apresentados em linha separada nas DF´s
-dfp|6.02.05|Caixa e equivalentes de caixa de subsidiárias transferidas para ativo mantido para venda
-dfp|6.02.05|Caixa e equivalentes de caixa por aquisição de sociedade
-dfp|6.02.05|Caixa e equivalentes de caixa recebidos na incorporação
-dfp|6.02.06|Caixa e Equivalentes de Caixa Incorporadas
-dfp|6.02.06|Caixa e Equivalentes de Caixa Incorporados
-dfp|6.02.06|Caixa e Equivalentes de Caixa por Combinação de Negócios
-dfp|6.02.06|Caixa e equivalentes de caixa adquiridos - Vale do Pontal
-dfp|6.02.06|Caixa e equivalentes de caixa incorporados
-dfp|6.02.06|Caixa e equivalentes de caixa por consolidação de sociedades
-dfp|6.02.06|Caixa e equivalentes de caixa por incorporação
-dfp|6.02.06|Caixa e equivalentes de caixa recebido por incorporação de sociedade ligada
-dfp|6.02.07|Caixa e Equivalentes de Caixa Incorporados
-dfp|6.02.07|Caixa e Equivalentes de caixa destinados à Venda
-dfp|6.02.07|Caixa e equivalentes de caixa incorporados de controlada
-dfp|6.02.07|Caixa e equivalentes de caixa incorporados de controladora
-dfp|6.02.07|Caixa e equivalentes de caixa na descontinuidade de controlada
-dfp|6.02.07|Caixa e equivalentes de caixa por combinação de  negócios
-dfp|6.02.07|Caixa e equivalentes de caixa por combinação de negócios
-dfp|6.02.08|Caixa e Equivalentes de Caixa Incorporados
-dfp|6.02.08|Caixa e Equivalentes de Caixa por Incorporação
-dfp|6.02.08|Caixa e Equivalentes de caixa de controladas incorporadas/adquiridas
-dfp|6.02.08|Caixa e equivalentes de caixa de operações descontinuadas
-dfp|6.02.08|Caixa e equivalentes de caixa incorporados
-dfp|6.02.08|Caixa e equivalentes de caixa incorporados de controlada
-dfp|6.02.08|Caixa e equivalentes de caixa recebido por incorporação
-dfp|6.02.09|Caixa e equivalentes de caixa incorporados de controladora
-dfp|6.02.10|Caixa e equivalentes de caixa advindo de combinação de negócios
-dfp|6.02.10|Caixa e equivalentes de caixa de operações descontinuadas
-dfp|6.02.10|Caixa e equivalentes de caixa incorporados
-dfp|6.02.10|Caixa e equivalentes de caixa investimento mantido para venda
-dfp|6.02.10|Caixa e equivalentes de caixa investimentos alienados
-dfp|6.02.11|Caixa e Equivalentes de Caixa de Controlada Adquirida
-dfp|6.02.14|Caixa e equivalentes de caixa de ativos alienados
-dfp|6.02.16|Caixa e Equivalentes de Caixa Líquido de Ativos e Passivos decorrentes da Aquisição do CorpBanca
-dfp|6.02.17|Caixa e Equivalentes de Caixa Líquido de Ativos e Passivos decorrentes da Aquisição da Recovery
-dfp|6.03.06|Caixa e Equivalentes de Caixa Adquiridos por Incorporação
-dfp|6.03.06|Caixa e equivalentes de caixa de incorporadora
-dfp|6.03.06|Caixa e equivalentes de caixa oriundos da reorganização societária
-dfp|6.03.08|Caixa e Equivalentes de Caixa Adquiridos por Incorporação
 itr|1.01|Caixa e Equivalentes de Caixa
 itr|1.01.01|Caixa e Equivalentes de Caixa
-itr|1.01.01.01|Caixa e Equivalentes de Caixa
 itr|1.01.01.01|Caixa e Equivalentes de Caixa - Disponíveis
+itr|1.01.01.01|Caixa e Equivalentes de Caixa
 itr|1.01.01.01|Caixa e equivalentes de caixa
+itr|1.01.01.01|Caixa e Equivalente de Caixa
 itr|1.01.01.02|Caixa e equivalentes de caixa
 itr|1.01.01.20|Caixa e Equivalentes de Caixa
-itr|6.02.02|Caixa e equivalentes de caixa de controlada adquirida
-itr|6.02.05|Caixa e Equivalentes de Caixa por Aquisição de Sociedade
-itr|6.02.08|Caixa e Equivalentes de Caixa por Incorporação
-itr|6.02.08|Caixa e Equivalentes de caixa de controladas incorporadas/adquiridas
-itr|6.02.09|Caixa e equivalentes de caixa - Tegma Logistica Integrada S.A.
 
 
-
-### Itens iniciados por "Aplicações Financeiras"
+### Itens iniciados por "Aplicações Financeiras" no balanço patrimonial
 
 TABELA|CD_CONTA|DS_CONTA
 ---|---|:---
