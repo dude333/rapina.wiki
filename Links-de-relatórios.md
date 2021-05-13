@@ -1,4 +1,27 @@
-## Fundos.NET: 
+# B3 
+
+## Empresas listadas na B3
+
+### Arquivo diário
+
+Para coleta do código de negociação com base no CNPJ.
+
+https://arquivos.b3.com.br/api/download/requestname?fileName=InstrumentsConsolidated&date=2021-05-10
+
+#### Resposta
+
+```
+type InstrumentsConsolidatedFile struct {
+	RedirectURL string `json:"redirectUrl"`
+	Token       string `json:"token"`
+	File        struct {
+	Name        string `json:"name"`
+	Extension   string `json:"extension"`
+	} `json:"file"`
+}
+```
+
+## FIIs
 
 ### IDs dos Relatórios
 - https://fnet.bmfbovespa.com.br/fnet/publico/pesquisarGerenciadorDocumentosCVM?paginaCertificados=false&tipoFundo=1
@@ -32,4 +55,3 @@ https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetDetailFundSIG/ 
     data := fmt.Sprintf(`{"typeFund":7,"cnpj":"0","identifierFund":"%s"}`, fiiCode[0:4])
     enc := base64.URLEncoding.EncodeToString([]byte(data))
 
-	
